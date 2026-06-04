@@ -1,0 +1,20 @@
+Trajectory Evaluation Results
+========================================
+
+Estimated trajectory: output_back_bottom_front_right_left_top/trajectory_tum.txt
+Ground truth: output_full/back_groundtruth.txt
+Number of poses: 236
+
+ATE (Absolute Trajectory Error):
+  RMSE:   2.483637 m
+  Mean:   2.153080 m
+  Median: 2.126750 m
+  Std:    1.238024 m
+  Max:    4.961507 m
+  Scale:  21.483881
+
+RPE (Relative Pose Error, delta=1):
+  Trans RMSE:   0.092775 m
+  Trans Mean:   0.084570 m
+  Rot RMSE:     4.428801 deg
+  Rot Mean:     2.709770 deg

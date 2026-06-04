@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast3R Trajectory Evaluation Summary</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            color: #333;
+            font-size: 11px;
+        }
+
+        h1 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            color: #222;
+        }
+
+        h2 {
+            font-size: 13px;
+            font-weight: bold;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        h3 {
+            font-size: 11px;
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 8px;
+            color: #444;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-bottom: 20px;
+            font-size: 10px;
+        }
+
+        th {
+            background: linear-gradient(180deg, #4a7eb8 0%, #2d5a8c 100%);
+            color: white;
+            padding: 8px 10px;
+            text-align: center;
+            font-weight: bold;
+            border: 1px solid #2d5a8c;
+        }
+
+        td {
+            padding: 6px 10px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        tr:nth-child(odd) {
+            background-color: #fff;
+        }
+
+        .section-title {
+            font-size: 12px;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        .subsection-title {
+            font-size: 10px;
+            font-style: italic;
+            color: #666;
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            font-weight: bold;
+        }
+
+        .best-value {
+            background-color: #e6f3e6;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Fast3R Trajectory Evaluation Summary</h1>
+
+    <p class="section-title">Multi-View Sequence Comparison (OmniSLAM Dataset)</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Sequence</th>
+                <th>Views</th>
+                <th>Poses</th>
+                <th>ATE<br>RMSE<br>(m)</th>
+                <th>ATE<br>Mean<br>(m)</th>
+                <th>ATE<br>Median<br>(m)</th>
+                <th>ATE<br>Max<br>(m)</th>
+                <th>Scale<br>Factor</th>
+                <th>RPE<br>Trans<br>(m)</th>
+                <th>RPE<br>Rot<br>(°)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Back</td>
+                <td>1</td>
+                <td>236</td>
+                <td>2.27</td>
+                <td>1.94</td>
+                <td>2.27</td>
+                <td>4.25</td>
+                <td>19.39</td>
+                <td>0.092</td>
+                <td>3.17</td>
+            </tr>
+            <tr>
+                <td>Back + Bottom</td>
+                <td>2</td>
+                <td>472</td>
+                <td>2.24</td>
+                <td>1.91</td>
+                <td>2.26</td>
+                <td>4.13</td>
+                <td>19.55</td>
+                <td>0.094</td>
+                <td>4.79</td>
+            </tr>
+            <tr>
+                <td>Back + Bottom +<br>Front</td>
+                <td>3</td>
+                <td>236</td>
+                <td class="best-value">2.13</td>
+                <td>1.85</td>
+                <td>2.08</td>
+                <td>4.17</td>
+                <td>19.90</td>
+                <td>0.096</td>
+                <td>7.58</td>
+            </tr>
+            <tr>
+                <td>Back + Bottom +<br>Front + Right +<br>Left</td>
+                <td>5</td>
+                <td>236</td>
+                <td>2.28</td>
+                <td>1.94</td>
+                <td>2.15</td>
+                <td>6.23</td>
+                <td>19.58</td>
+                <td>0.093</td>
+                <td>5.51</td>
+            </tr>
+            <tr>
+                <td>Back + Bottom +<br>Front + Right +<br>Left + Top</td>
+                <td>6</td>
+                <td>236</td>
+                <td>2.48</td>
+                <td>2.15</td>
+                <td>2.35</td>
+                <td>4.96</td>
+                <td>21.48</td>
+                <td>0.093</td>
+                <td>4.43</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Detailed Results</h2>
+
+    <p class="subsection-title">ATE (Absolute Trajectory Error) - Position Accuracy</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Sequence</th>
+                <th>RMSE<br>(m)</th>
+                <th>Mean<br>(m)</th>
+                <th>Median<br>(m)</th>
+                <th>Std<br>(m)</th>
+                <th>Max<br>(m)</th>
+                <th>Scale<br>Factor</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Back (1 view)</td>
+                <td>2.27</td>
+                <td>1.94</td>
+                <td>2.27</td>
+                <td>1.18</td>
+                <td>4.25</td>
+                <td>19.39</td>
+            </tr>
+            <tr>
+                <td>+Bottom (2 views)</td>
+                <td>2.24</td>
+                <td>1.91</td>
+                <td>2.26</td>
+                <td>1.17</td>
+                <td>4.13</td>
+                <td>19.55</td>
+            </tr>
+            <tr>
+                <td>+Front (3 views)</td>
+                <td class="best-value">2.13</td>
+                <td class="best-value">1.85</td>
+                <td>2.08</td>
+                <td>1.12</td>
+                <td>4.17</td>
+                <td>19.90</td>
+            </tr>
+            <tr>
+                <td>+Right/Left (5 views)</td>
+                <td>2.28</td>
+                <td>1.94</td>
+                <td>2.15</td>
+                <td>1.20</td>
+                <td>6.23</td>
+                <td>19.58</td>
+            </tr>
+            <tr>
+                <td>+Top (6 views)</td>
+                <td>2.48</td>
+                <td>2.15</td>
+                <td>2.35</td>
+                <td>1.26</td>
+                <td>4.96</td>
+                <td>21.48</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p class="subsection-title">RPE (Relative Pose Error) - Local Drift</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Sequence</th>
+                <th>Trans RMSE (m)</th>
+                <th>Trans Mean (m)</th>
+                <th>Rot RMSE (°)</th>
+                <th>Rot Mean (°)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Back (1 view)</td>
+                <td class="best-value">0.092</td>
+                <td>0.085</td>
+                <td class="best-value">3.17</td>
+                <td>2.43</td>
+            </tr>
+            <tr>
+                <td>+Bottom (2 views)</td>
+                <td>0.094</td>
+                <td>0.085</td>
+                <td>4.79</td>
+                <td>2.75</td>
+            </tr>
+            <tr>
+                <td>+Front (3 views)</td>
+                <td>0.096</td>
+                <td>0.087</td>
+                <td>7.58</td>
+                <td>4.35</td>
+            </tr>
+            <tr>
+                <td>+Right/Left (5 views)</td>
+                <td>0.093</td>
+                <td>0.086</td>
+                <td>5.51</td>
+                <td>3.20</td>
+            </tr>
+            <tr>
+                <td>+Top (6 views)</td>
+                <td>0.093</td>
+                <td>0.085</td>
+                <td>4.43</td>
+                <td>3.04</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+
+</html>
