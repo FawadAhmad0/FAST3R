@@ -1,0 +1,11 @@
+LICENSE
+README.md
+setup.py
+fast3r/__init__.py
+fast3r/eval.py
+fast3r/resume_train.py
+fast3r/train.py
+fast3r.egg-info/PKG-INFO
+fast3r.egg-info/SOURCES.txt
+fast3r.egg-info/dependency_links.txt
+fast3r.egg-info/top_level.txt

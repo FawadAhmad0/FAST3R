@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: fast3r
+Version: 1.0
+Summary: Fast3R: Fast 3D Reconstruction
+Home-page: https://fast3r-3d.github.io/
+Author: Jianing Yang
+Author-email: jianingy@umich.edu
+License-File: LICENSE
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: license-file
+Dynamic: summary

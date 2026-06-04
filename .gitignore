@@ -29,7 +29,7 @@ var/
 wheels/
 pip-wheel-metadata/
 share/python-wheels/
-*.egg-info/
+
 .installed.cfg
 *.egg
 MANIFEST
@@ -65,4 +65,4 @@ configs/local/default.yaml
 
 # Ignore large output directories
 output_*
-demo_outputs/
+
